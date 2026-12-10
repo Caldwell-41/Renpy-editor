@@ -89,7 +89,7 @@ jobs:
           test "$(git rev-parse HEAD)" = "$CANDIDATE"
           mkdir -p "$RUNNER_TEMP/help-production"
           git rev-parse HEAD > "$RUNNER_TEMP/help-production/candidate.txt"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 24.19.0
           cache: npm
@@ -228,7 +228,7 @@ jobs:
           test "$(git rev-parse HEAD)" = "$CANDIDATE"
           mkdir -p "$RUNNER_TEMP/owned-screen"
           git rev-parse HEAD > "$RUNNER_TEMP/owned-screen/candidate.txt"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 24.19.0
           cache: npm
@@ -376,7 +376,7 @@ jobs:
           test "$(git rev-parse HEAD)" = "$CANDIDATE"
           mkdir -p "$RUNNER_TEMP/canvas-proof"
           git rev-parse HEAD > "$RUNNER_TEMP/canvas-proof/candidate.txt"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 24.19.0
           cache: npm
